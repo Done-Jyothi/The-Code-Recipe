@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Kitchen Coder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --main-red: #E2725B;
+            --main-blue: #232C53;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background-color: #fff8f5;
+        }
+        .navbar, .footer {
+            background-color: var(--main-blue);
+        }
+        .navbar-brand, .nav-link, .footer {
+            color: #fff !important;
+            font-weight: 600;
+        }
+        .accent {
+            color: var(--main-red);
+        }
+        .contact-sidebar {
+            background: var(--main-blue);
+            color: #fff;
+            border-radius: 0.75rem;
+        }
+        .contact-sidebar h5, .contact-sidebar p, .contact-sidebar a {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand accent" href="index.html">The Kitchen Coder</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Tips & Guides</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content: Contact Grid -->
+    <main class="container py-5">
+      <h1 class="mb-4 accent text-center">Contact & Feedback</h1>
+      <div class="row justify-content-center g-5">
+        <!-- Feedback Form -->
+        <div class="col-12 col-md-7">
+          <form class="p-4 bg-white rounded shadow" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label accent">Name</label>
+              <input type="text" class="form-control" id="name" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label accent">Email address</label>
+              <input type="email" class="form-control" id="email" required>
+              <div class="invalid-feedback">Please provide a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label accent">Message</label>
+              <textarea class="form-control" id="message" rows="5" required></textarea>
+              <div class="invalid-feedback">Message cannot be empty.</div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="background: var(--main-red); border:none;">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Sidebar -->
+        <div class="col-12 col-md-4">
+          <div class="contact-sidebar p-4">
+            <h5>Contact Information</h5>
+            <p>Email: <a href="mailto:kitchencoder@example.com" class="accent">jyothidone197@gmail.com</a></p>
+            <p>Location: AP, India</p>
+            <p>GitHub: <a href="https://github.com/yourusername" target="_blank" class="accent text-decoration-underline">https://github.com/Done-Jyothi</a></p>
+            <hr class="bg-light">
+            <p>If you have feedback or suggestions, please use the form or email us directly!</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-3 mt-5 text-center">
+      <div class="container">
+        <span class="text-light">&copy; The Code Recipe.</span>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Bootstrap 5 client-side form validation
+      (() => {
+        'use strict'
+        const forms = document.querySelectorAll('form')
+        Array.from(forms).forEach(form => {
+          form.addEventListener('submit', event => {
+            if (!form.checkValidity()) {
+              event.preventDefault()
+              event.stopPropagation()
+            }
+            form.classList.add('was-validated')
+          }, false)
+        })
+      })()
+    </script>
+</body>
+</html>
