@@ -52,9 +52,13 @@ While creating **The Code Recipe**, we learned:
 
 Jyothi — Developer & Designer
 
+---
+
 📬 **Contact**
 
 For feedback or collaboration opportunities, feel free to connect!
+
+
 📧 Email:jyothidone197@gmail.com
 
 🌐 Website: https://code-recipe.netlify.app/
